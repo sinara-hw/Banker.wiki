@@ -3,6 +3,7 @@ Interfaces include:
 - 8 x 8 channel IDC connectors, compatible with IDC-BNC and future IDC-SMA.
 - 2 x 32 channel VHDCI connectors.
 - 2 downstream EEM connectors that enable daisy-chain conenction of several Banker modules.
+- front panel DC Jack and rear side Molex supply connector.
 
 All outputs can be configured  either as 3.3 or 5V. They can drive 50R load when set to 5V.
 FPGA can is configured from on-board FLASH. FLASH can be updated over I2C or with on-board SPI connector.
