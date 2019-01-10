@@ -13,7 +13,7 @@ A couple potential use cases and ideas for Banker:
 * Controlling many TTL channels (shutters, triggers) with only a single EEM slot.
 * The three EEM connectors can be used with any EEM module, e.g. [DIO_BNC](https://github.com/sinara-hw/DIO_BNC), [DIO_SMA](https://github.com/sinara-hw/DIO_SMA) or [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45)
 * The eight IDC26 connectors can be used with [BNC_IDC](https://github.com/sinara-hw/BNC_IDC)
-* The two VHDCI connectors can be used with [VHDCI_Carrier](https://github.com/sinara-hw/VHDCI_Carrier), [FMC DIO 32ch LVDS a](https://www.ohwr.org/projects/fmc-dio-32chlvdsa), or [FMC_VHDCI](https://www.ohwr.org/projects/fmc-vhdci/wiki/Wiki), or [VHDCI_EDGE](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE), or [VHDCI_EDGE_buffered](Banker_VHDCI_2_EDGE_Buffered). The latter two allow simple extenion in DIN-rails with a host of widely available enclosures and mounting approaches.
+* The two VHDCI connectors can be used with [FMC_VHDCI](https://www.ohwr.org/projects/fmc-vhdci/wiki/Wiki), or [VHDCI_EDGE](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE), or [VHDCI_EDGE_buffered](Banker_VHDCI_2_EDGE_Buffered). The latter two allow simple extenion in DIN-rails with a host of widely available enclosures and mounting approaches.
 * All connectors are very simple and suitable for custom projects and breakouts.
 * A basic gateware approach would implement each port of eight signals as a group of SPI addressable registers (direction, input, output, clear output, set output). Maybe with double buffering and some latching operation that synchronizes changes across banks.
 * Simple remote LVDS IO with VHDCI cables.
