@@ -24,12 +24,13 @@ A couple potential use cases and ideas for Banker:
 
 ![Banker](https://github.com/sinara-hw/Banker/blob/master/Banker_Top.PNG)
 
-For VHDCI connectors there are several DIN-rail compatible modules foreseen. They are interconnected using edge connectors and can be configured as mix of 4 modules of following type:
-- 8 channel D-SUB
-- 8 channel BNC
-- 8 channel SMA
+The VHDCI connections can be used to interface with either [non-buffered](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE) or [buffered](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE_Buffered) remote boards that distribute signals to neighboring modules. These modules can be assembled together and placed in COTS enclosures. The enclosures fit onto the cheap and simple DIN rail standard.
 
-VHDCI cable is connected to either non-buffered or buffered DIN adapter that distributes signals to neighbouring DIN modules.
+There are several DIN-rail compatible modules foreseen. They are interconnected using edge connectors and can be configured as mix of 4 modules of following type:
+
+- [8 channel D-SUB](https://github.com/sinara-hw/Banker_EDGE_2_DSUB)
+- [8 channel BNC](https://github.com/sinara-hw/Banker_EDGE_2_BNC)
+- [8 channel SMA](https://github.com/sinara-hw/Banker_EDGE_2_SMA)
+- 8 channel screw terminal
 
 ![DIN_subsystem](https://user-images.githubusercontent.com/4325054/45636959-919c9e80-baa9-11e8-90de-5db83b6e3874.png)
-
