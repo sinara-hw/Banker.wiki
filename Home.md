@@ -17,9 +17,10 @@ A couple potential use cases and ideas for Banker:
 * All connectors are very simple and suitable for custom projects and breakouts.
 * A basic gateware approach would implement each port of eight signals as a group of SPI addressable registers (direction, input, output, clear output, set output). Maybe with double buffering and some latching operation that synchronizes changes across banks.
 * Simple remote LVDS IO with VHDCI cables.
-* Programmable logic router for photon coincidence detection and correlation.
-* Simple photon counter, TDC, start-stop counter.
-* Interlock logic router and supervisor.
+* Programmable logic router for photon coincidence detection and large matrix photon correlation, higher order correlator.
+* Simple photon counter, TDC, start-stop counter, high-res TDC with any of the available techniques (wave union etc).
+* Interlock logic router, supervisor, watchdog.
+* Large array SPI router/multiplexer. 16 SPI independent buses with 5 chip selects each. Or 32 independent SPI buses.
 
 ![Banker](https://github.com/sinara-hw/Banker/blob/master/Banker_Top.PNG)
 
