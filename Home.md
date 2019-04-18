@@ -22,8 +22,7 @@ A couple potential use cases and ideas for Banker:
 * Interlock logic router, supervisor, watchdog.
 * Large array SPI router/multiplexer. 16 SPI independent buses with 5 chip selects each. Or 32 independent SPI buses.
 
-![Banker](https://user-images.githubusercontent.com/4325054/53825215-1440e980-3f76-11e9-8c9a-80a086284e8e.jpg)
-![Banker](https://github.com/sinara-hw/Banker/blob/master/Banker_Top.PNG)
+![Banker](Banker_v1.0_top_small.jpg)
 
 The VHDCI connections can be used to interface with either [non-buffered](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE) or [buffered](https://github.com/sinara-hw/Banker_VHDCI_2_EDGE_Buffered) remote boards that distribute signals to neighboring modules. These modules can be assembled together and placed in COTS enclosures. The enclosures fit onto the cheap and simple DIN rail standard.
 
@@ -34,4 +33,4 @@ There are several DIN-rail compatible modules foreseen. They are interconnected 
 - [8 channel SMA](https://github.com/sinara-hw/Banker_EDGE_2_SMA)
 - 8 channel screw terminal
 
-![DIN_subsystem](https://user-images.githubusercontent.com/4325054/45636959-919c9e80-baa9-11e8-90de-5db83b6e3874.png)
+![Banker](Banker_EDGE_v1.0_top_small.jpg)
