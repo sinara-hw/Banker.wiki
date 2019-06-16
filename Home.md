@@ -38,4 +38,4 @@ There are several DIN-rail compatible modules foreseen. They are interconnected 
 # Gateware
 
 * [Flashing via I2C](https://github.com/quartiq/kasli-i2c/blob/master/flash_banker.py)
-* [GPIO gateware and driver](https://github.com/quartiq/banker)
+* [GPIO gateware and driver](https://github.com/quartiq/banker/issues/1)
