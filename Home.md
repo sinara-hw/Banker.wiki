@@ -32,6 +32,7 @@ There are several DIN-rail compatible modules foreseen. They are interconnected 
 - [8 channel BNC](https://github.com/sinara-hw/Banker_EDGE_2_BNC)
 - [8 channel SMA](https://github.com/sinara-hw/Banker_EDGE_2_SMA)
 - 8 channel screw terminal
+- 32 channel with 8 RJ45 connectors (each RJ45 3 out, 1 in, SPI-style)
 
 ![Banker](Banker_EDGE_v1.0_top_small.jpg)
 
