@@ -1,4 +1,11 @@
-Banker is versatile 128 LVTTL GPIO module. It has flexible connectivity and ICE40HX8K-CT256 FPGA.
+# Banker
+
+A versatile 128 LVTTL GPIO module. It has flexible connectivity and ICE40HX8K-CT256 FPGA.
+
+Design files (schematics, PCB layouts, BOMs) can be found at [Banker/releases](https://github.com/sinara-hw/Banker/releases).
+
+## Overview
+
 Interfaces include:
 - 8 x 8 channel IDC connectors, compatible with IDC-BNC and future IDC-SMA.
 - 2 x 32 channel VHDCI connectors.
